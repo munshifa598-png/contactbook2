@@ -279,6 +279,11 @@ This is a learning project. Feel free to modify and enhance it!
 
 Created for educational purposes - Contact Book Application with Flask & MongoDB
 
+## Team Members
+- MUNSHIFA K
+- LINA RAHIMAN
+- MINHA ASHRAF
+
 ---
 
 **Made with ❤️ for learning Python and MongoDB**
